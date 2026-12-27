@@ -9,6 +9,24 @@ Final-year B.Tech student in Computer Science and Engineering at Government Coll
 - Hands-on experience in web application development, software testing, debugging and client-based software customization.
 - Interested in software development, problem-solving and data visualization.
 
+## Professional Experience
+
+### DRACONIX Tech Solutions Pvt. Ltd.
+Software development internship involving:
+
+- Commercial web application development and functional testing.
+- React-based storefront redesign and responsive UI development.
+- Client-specific e-commerce software customization.
+- Product catalog management and data validation.
+- AWS S3 integration, API testing and deployment support.
+
+### BPUTNotes.in
+Frontend development involving:
+
+- React-based interface development.
+- Google Sheets integration for academic resource tracking.
+- UI animations and interaction improvements.
+
 ## Technical Skills
 
 - **Programming:** Python, JavaScript, SQL
