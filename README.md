@@ -1,16 +1,27 @@
-## Hi there 👋
+# Tanushree Pradhan
 
-<!--
-**pradhan-tanushree/pradhan-tanushree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year B.Tech student in Computer Science and Engineering at Government College of Engineering, Keonjhar, graduating in 2027.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Development Intern at DRACONIX Tech Solutions Pvt. Ltd.
+- Frontend Developer at BPUTNotes.in.
+- Hands-on experience in web application development, software testing, debugging and client-based software customization.
+- Interested in software development, problem-solving and data visualization.
+
+## Technical Skills
+
+- **Programming:** Python, JavaScript, SQL
+- **Web Development:** React.js, HTML, CSS
+- **Backend and Cloud Exposure:** ASP.NET Core, PostgreSQL, AWS S3, IIS
+- **Data Analysis:** Pandas, NumPy, Streamlit, Matplotlib, Seaborn
+- **Development Tools:** Git, GitHub, Visual Studio
+
+## Projects
+
+- **Medical Data Visualizer:** Academic group project involving interactive visualization of approximately 70,000 medical examination records.
+- **CodSoft Internship Projects:** Python-based project notebooks.
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/tanushreepradhan/)
